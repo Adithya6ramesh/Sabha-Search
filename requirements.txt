@@ -1,0 +1,26 @@
+# Core dependencies - Updated for compatibility
+langchain-community>=0.0.13
+langchain-google-genai>=0.0.6
+langchain>=0.1.0
+chromadb>=0.4.22
+pypdf>=3.17.4
+
+# OCR dependencies for scanned PDFs
+pytesseract>=0.3.10
+Pillow>=9.0.0
+pdf2image>=1.16.0
+
+# Embedding dependencies
+sentence-transformers>=2.2.0
+transformers>=4.21.0
+torch>=1.12.0
+
+# Google AI dependencies
+google-generativeai>=0.3.2
+
+# Utility dependencies
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Use pre-compiled numpy for Windows
+numpy>=1.24.0
